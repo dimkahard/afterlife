@@ -1,0 +1,46 @@
+{
+	"echoes": {
+
+	},
+	"meta": {
+		"abilities_unlocked": [
+			"shadow_dash"
+		],
+		"achievements": {
+
+		},
+		"artifacts_found": [],
+		"endings": [],
+		"first_run_done": false,
+		"secret_boss_unlocked": false,
+		"shards": 0,
+		"stats": {
+			"bosses_killed": 0,
+			"damage_dealt": 0,
+			"damage_taken": 0,
+			"deaths": 0,
+			"echo_hits": 0,
+			"kills": 0,
+			"max_echoes": 0,
+			"perfect_dodges": 0,
+			"play_time": 0,
+			"runs": 0,
+			"wins": 0
+		},
+		"story_flags": {
+
+		},
+		"total_shards_earned": 0,
+		"upgrades": {
+
+		},
+		"weapons_unlocked": [
+			"broken_blade"
+		]
+	},
+	"run": null,
+	"settings_hint": {
+
+	},
+	"version": 1
+}

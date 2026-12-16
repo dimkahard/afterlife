@@ -1,0 +1,21 @@
+extends SceneTree
+func _initialize(): call_deferred("run")
+func run():
+ var stage := Node3D.new()
+ root.add_child(stage)
+ seed(713)
+ var expected := randi()
+ seed(713)
+ var shadow_script = load("res://scripts/experimental/ground_shadow_25d.gd")
+ var a = shadow_script.new()
+ var b = shadow_script.new()
+ stage.add_child(a)
+ stage.add_child(b)
+ assert(randi() == expected)
+ assert(a.mesh != null and a.mesh == b.mesh and a.material_override == b.material_override)
+ assert(a.position.y > 0 and a.scale.x > 0 and a.scale.z > 0)
+ assert(a.get_children().is_empty() and b.get_children().is_empty())
+ print("PASS actor ground shadows share resources and do not consume gameplay RNG or add collisions")
+ stage.queue_free()
+ await process_frame
+ quit(0)

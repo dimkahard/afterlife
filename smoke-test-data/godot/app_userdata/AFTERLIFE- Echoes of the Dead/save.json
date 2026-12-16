@@ -1,0 +1,107 @@
+{
+	"echoes": {
+		"fixed_room_00": [
+			{
+				"e": [
+					[
+						0.633,
+						"attack",
+						{
+							"aim": 0,
+							"combo": 0
+						}
+					]
+				],
+				"geometry": "arena_1280x720_v1",
+				"room": "fixed_room_00",
+				"s": [
+					[
+						0.02,
+						220,
+						360,
+						0,
+						"idle"
+					],
+					[
+						0.13,
+						220,
+						360,
+						-1.9,
+						"idle"
+					],
+					[
+						0.25,
+						226,
+						360,
+						0,
+						"run"
+					],
+					[
+						0.35,
+						232,
+						360,
+						0,
+						"run"
+					],
+					[
+						0.47,
+						239,
+						360,
+						0,
+						"run"
+					],
+					[
+						0.57,
+						245,
+						360,
+						0,
+						"run"
+					]
+				],
+				"t": 0.63,
+				"v": 1
+			}
+		]
+	},
+	"meta": {
+		"abilities_unlocked": [
+			"shadow_dash"
+		],
+		"achievements": {
+
+		},
+		"artifacts_found": [],
+		"endings": [],
+		"first_run_done": false,
+		"secret_boss_unlocked": false,
+		"shards": 9,
+		"stats": {
+			"bosses_killed": 0,
+			"damage_dealt": 0,
+			"damage_taken": 0,
+			"deaths": 0,
+			"echo_hits": 0,
+			"kills": 2,
+			"max_echoes": 0,
+			"perfect_dodges": 0,
+			"play_time": 0,
+			"runs": 2,
+			"wins": 0
+		},
+		"story_flags": {
+
+		},
+		"total_shards_earned": 9,
+		"upgrades": {
+
+		},
+		"weapons_unlocked": [
+			"broken_blade"
+		]
+	},
+	"run": null,
+	"settings_hint": {
+
+	},
+	"version": 1
+}

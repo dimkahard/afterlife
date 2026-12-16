@@ -1,0 +1,62 @@
+extends SceneTree
+func _initialize(): call_deferred("run")
+func run():
+ var loot = load("res://scripts/loot/loot_data.gd")
+ var balance = load("res://scripts/loot/loot_balance.gd")
+ assert(balance.rarity(0.024,false,{}) == "legendary")
+ assert(balance.rarity(0.025,false,{}) == "rare")
+ assert(balance.rarity(0.14,false,{}) == "magic")
+ assert(balance.rarity(0.46,false,{}) == "common")
+ assert(balance.rarity(0.079,true,{}) == "legendary")
+ assert(balance.rarity(0.08,true,{}) == "rare")
+ assert(balance.rarity(0.45,true,{}) == "magic")
+ assert(balance.thresholds({"normal_thresholds":[0.5,-2.0,2.0]},false) == [0.5,0.5,1.0])
+ assert(balance.thresholds({"normal_thresholds":"bad"},false) == [0.025,0.14,0.46])
+ # Explicit balancing must change the actual roll and keep deterministic streams.
+ for i in 500:
+  assert(loot.roll(i,0,0,false,false,{"relic_drop":0.0}).is_empty())
+  assert(not loot.roll(i,0,0,false,false,{"relic_drop":1.0}).is_empty())
+  var forced: Dictionary = loot.roll(i,0,0,false,true,{"normal_thresholds":[1.0,1.0,1.0]})
+  assert(forced.rarity == "legendary")
+  assert(loot.monster_weapon(i,0,0,"hunter",{"hunter_weapon_drop":0.0}).is_empty())
+  assert(loot.monster_weapon(i,0,0,"hunter",{"hunter_weapon_drop":1.0}).weapon == "hunter_fang")
+  assert(loot.monster_armor(i,0,0,"brute",{"brute_armor_drop":0.0}).is_empty())
+  assert(loot.monster_armor(i,0,0,"brute",{"brute_armor_drop":1.0}).armor == "brute_plate")
+  var rng := RandomNumberGenerator.new()
+  rng.seed = i + 32452843 + 7919
+  if rng.randf() < 0.38:
+   var r := rng.randf()
+   var old := "legendary" if r < .025 else ("rare" if r < .14 else ("magic" if r < .46 else "common"))
+   assert(loot.roll(i,0,0,false).rarity == old)
+  else: assert(loot.roll(i,0,0,false).is_empty())
+ seed(883)
+ var expected := randi()
+ seed(883)
+ loot.roll(8,0,0,false)
+ loot.monster_weapon(8,0,0,"hunter")
+ assert(randi() == expected)
+ var state = root.get_node("GameState")
+ var game = load("res://scenes/main.tscn").instantiate()
+ root.add_child(game)
+ await process_frame
+ game.start_game()
+ await process_frame
+ for enemy in get_nodes_in_group("enemies"): enemy.set_physics_process(false)
+ var p = game.player
+ assert(not p.weapon_glow.visible)
+ var weapon: Dictionary = loot.weapon_reward("executioner")
+ state.loot_bag.append(weapon)
+ game.show_inventory()
+ game.equip_loot(state.loot_bag.size()-1)
+ assert(p.weapon_id == "grave_sabre" and p.weapon_glow.visible and p.weapon_glow.rarity == "rare")
+ assert(p.weapon_glow.icon == p.weapon_sprite.texture)
+ var clock: float = p.weapon_glow.phase
+ p.weapon_glow._process(0.2)
+ assert(p.weapon_glow.phase > clock)
+ game.equip_loot(state.loot_bag.size()-1)
+ assert(not p.weapon_glow.visible and p.weapon_id == state.base_weapon_id)
+ game.close_inventory()
+ game.queue_free()
+ await process_frame
+ print("PASS adjustable drop/rarity thresholds, legacy determinism, actual weapon equip glow and removal")
+ quit()

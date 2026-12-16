@@ -1,0 +1,160 @@
+{
+  "source": "VSCO 2 Community Edition, Versilian Studios",
+  "license": "CC0-1.0",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "processing": "resample 32000 Hz, FLAC PCM16; pitch-shifting and envelopes during arrangement",
+  "samples": {
+    "vln_a3": {
+      "source_path": "Strings/Violin Section/susVib/VlnEns_susVib_A3_v2.wav",
+      "source_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_A3_v2.wav",
+      "original_sha256": "3fc4a9e22037643fce11e755da72c61c664893f83e637c24a7b5c2d3824ab986",
+      "processed_sha256": "275a170691db9711db76ac71b2f49d3941beeffa98680df347e518c5e2f6485b",
+      "source_rate": 44100,
+      "channels": 2
+    },
+    "vln_c4": {
+      "source_path": "Strings/Violin Section/susVib/VlnEns_susVib_C4_v2.wav",
+      "source_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_C4_v2.wav",
+      "original_sha256": "5857387b40c412f756ef281c1171247664432a4e5078c98142d595d15cd92ef9",
+      "processed_sha256": "7b04f802f31ac94256c26c51f4b9e71528fde7823bce22d7484c63d323bb6d3d",
+      "source_rate": 44100,
+      "channels": 2
+    },
+    "vln_g4": {
+      "source_path": "Strings/Violin Section/susVib/VlnEns_susVib_G4_v2.wav",
+      "source_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_G4_v2.wav",
+      "original_sha256": "a1d6d5a0397541692e2f88a0cd9820eabe90407784ee631aa3bfa74772637a65",
+      "processed_sha256": "0a5a32ba6afbd14be3b1c0d990bc174981d535de5ad313b3ab39e7b2c6c64615",
+      "source_rate": 44100,
+      "channels": 2
+    },
+    "vln_d5": {
+      "source_path": "Strings/Violin Section/susVib/VlnEns_susVib_D5_v2.wav",
+      "source_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_D5_v2.wav",
+      "original_sha256": "0c2ca9de723bed0a0968e32126b934f778cd678b367a29e7fde91004daf84daf",
+      "processed_sha256": "ebb889562728fe63dc157eb021d679e863dbd23250dd463b47554e08fbc0df9f",
+      "source_rate": 44100,
+      "channels": 2
+    },
+    "spic_c4": {
+      "source_path": "Strings/Violin Section/Spic/VlnEns_Spic_C4_v2_rr1.wav",
+      "source_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/Spic/VlnEns_Spic_C4_v2_rr1.wav",
+      "original_sha256": "a14e9795677e0c418f1e18f7b640bc27b8cb3aef4cfef766e18caf38549ffe56",
+      "processed_sha256": "307269d69f59b4f70e48e45abcf94358ae1dc241a826fa46c3d3758cb9947d6b",
+      "source_rate": 44100,
+      "channels": 2
+    },
+    "spic_g4": {
+      "source_path": "Strings/Violin Section/Spic/VlnEns_Spic_G4_v2_rr1.wav",
+      "source_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/Spic/VlnEns_Spic_G4_v2_rr1.wav",
+      "original_sha256": "3345451be62b9bdfbbf6bb03f22f410484abb75585992336d530215fc4df7141",
+      "processed_sha256": "14c5cbc30f7153296ed628c604c2d3647f0adec7d11bb6768b7acbf73f21a3a7",
+      "source_rate": 44100,
+      "channels": 2
+    },
+    "spic_d5": {
+      "source_path": "Strings/Violin Section/Spic/VlnEns_Spic_D5_v2_rr1.wav",
+      "source_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/Spic/VlnEns_Spic_D5_v2_rr1.wav",
+      "original_sha256": "959a93165a9271657b4bc97c75eded62deab37b03128f71f0f1f4c8903e50b84",
+      "processed_sha256": "38068ec86efbf94ae43fb3d648678b510c69ca43f69d6fff56bcf04034ccfe28",
+      "source_rate": 44100,
+      "channels": 2
+    },
+    "horn_a2": {
+      "source_path": "Brass/F Horn/sus/MOHorn_sus_A2_v3_1.wav",
+      "source_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Brass/F%20Horn/sus/MOHorn_sus_A2_v3_1.wav",
+      "original_sha256": "7ca89d390ac4f9d680d8052a0df0adac9051d844f6fca9154f29cc7aa8b4095a",
+      "processed_sha256": "77b45302f2bcc01429fcd6ba6bd444bc11ed9600d5aa773f5218644798629a6a",
+      "source_rate": 44100,
+      "channels": 2
+    },
+    "horn_c3": {
+      "source_path": "Brass/F Horn/sus/MOHorn_sus_C3_v3_1.wav",
+      "source_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Brass/F%20Horn/sus/MOHorn_sus_C3_v3_1.wav",
+      "original_sha256": "75156ce041d9c60e4de0099b4c6d81cafffd34f45be7bca3e6fa7ebff0eadb80",
+      "processed_sha256": "2c3a7849e830999dc050d16e90ad224888323a315959407f01ea4b3454e331b8",
+      "source_rate": 44100,
+      "channels": 2
+    },
+    "horn_d4": {
+      "source_path": "Brass/F Horn/sus/MOHorn_sus_D4_v1_1.wav",
+      "source_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Brass/F%20Horn/sus/MOHorn_sus_D4_v1_1.wav",
+      "original_sha256": "2866520e737f3826ee9f53693f148109a9cc2d2e54235db0b92f78b2c100b8f7",
+      "processed_sha256": "558392db74ee8500b4e0cb3362f88a10d91a2bebb9913851d9119adb7c03d248",
+      "source_rate": 44100,
+      "channels": 2
+    },
+    "horn_f4": {
+      "source_path": "Brass/F Horn/sus/MOHorn_sus_F4_v1_1.wav",
+      "source_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Brass/F%20Horn/sus/MOHorn_sus_F4_v1_1.wav",
+      "original_sha256": "580b2e57aa42f5fd6e4ecb65dcb79f01dfe510e98ddc2bea0a77fca1cba8d424",
+      "processed_sha256": "a4197366c6d1c7156b1f4057c5db0a2bf92fe7094a0baac0d0981865d9fa75ce",
+      "source_rate": 44100,
+      "channels": 2
+    },
+    "cello_a2": {
+      "source_path": "Strings/Cello Section/susvib/susvib_A2_v3_1.wav",
+      "source_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_A2_v3_1.wav",
+      "original_sha256": "b7f226f19b9616abe5fa4a27ef50116667e19eb0127f30eacfa6d1a83e9149f0",
+      "processed_sha256": "c8b345c6fa72cbe0498346170d38f5065ebf888490206d8765b0c42b6e407e51",
+      "source_rate": 44100,
+      "channels": 2
+    },
+    "cello_c3": {
+      "source_path": "Strings/Cello Section/susvib/susvib_C3_v3_1.wav",
+      "source_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_C3_v3_1.wav",
+      "original_sha256": "51e884d54eea3bf4ba7ee35289a09f15ddb6a52cd849248d01bf18477ccbd07b",
+      "processed_sha256": "7ac4c414d8a8a674be0b1301273e63e3edca97238190911b942013dce5f50806",
+      "source_rate": 44100,
+      "channels": 2
+    },
+    "cello_g3": {
+      "source_path": "Strings/Cello Section/susvib/susvib_G3_v3_1.wav",
+      "source_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_G3_v3_1.wav",
+      "original_sha256": "17df597c259a849870aa25e9fbfa6093371851f83ba7b9deb9cb9e1ec11463a7",
+      "processed_sha256": "63d2a082bdc2b4619326288989cd0c354ad82ebfef1242905827af4eac0f84f7",
+      "source_rate": 44100,
+      "channels": 2
+    },
+    "timpani_1": {
+      "source_path": "Percussion/Timpani/Timpani1_Hit_v3_rr1_Sum.wav",
+      "source_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Percussion/Timpani/Timpani1_Hit_v3_rr1_Sum.wav",
+      "original_sha256": "8b39a785901d08dee14dd89914bdf2201e16ee418965e4d903fdb8e280a14d24",
+      "processed_sha256": "07c20badd58d2fb4d32f478fc30569f5be43a1d4a0b4e55732b1f5d1bc4759c8",
+      "source_rate": 44100,
+      "channels": 2
+    },
+    "timpani_3": {
+      "source_path": "Percussion/Timpani/Timpani3_Hit_v3_rr1_Sum.wav",
+      "source_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Percussion/Timpani/Timpani3_Hit_v3_rr1_Sum.wav",
+      "original_sha256": "46cd2ba3798f9e3a6be515b13dbc37d2ef65c82afb0d0e9e34121e4524bfcd3a",
+      "processed_sha256": "3b6b5a5f8dc3c3017e3e6ac31743664e57ae3742715670967ad1b33c1bf838d6",
+      "source_rate": 44100,
+      "channels": 2
+    },
+    "cello_c1": {
+      "source_path": "Strings/Cello Section/susvib/susvib_C1_v3_1.wav",
+      "source_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_C1_v3_1.wav",
+      "original_sha256": "19195ab85ab71626bd11e7100febdaeeba1c237ff5887b934fd0ffd8dfad82cb",
+      "processed_sha256": "56ceaf87d64484ad732b21125ee136110e058313f2d459dbad8b9fba36cde2ab",
+      "source_rate": 44100,
+      "channels": 2
+    },
+    "cello_g1": {
+      "source_path": "Strings/Cello Section/susvib/susvib_G1_v3_1.wav",
+      "source_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_G1_v3_1.wav",
+      "original_sha256": "e4c61d4ab855ec20ddb69ff608a1c066ff8a779ddd08d1dfe1d534d3a4563ad0",
+      "processed_sha256": "71424740189bbbd75e37445e34892eb15c200c6ef64ba1c6d7b404898e0260bd",
+      "source_rate": 44100,
+      "channels": 2
+    },
+    "cello_d2": {
+      "source_path": "Strings/Cello Section/susvib/susvib_D2_v3_1.wav",
+      "source_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_D2_v3_1.wav",
+      "original_sha256": "fc946615cd6550570c8f05d61c0d59b9079bf9daba8bf25be7943487fea5a7ae",
+      "processed_sha256": "c4c878b2211f19cc46c06dc681cfd7d6e196395a272f7979fe810dafd2d37e98",
+      "source_rate": 44100,
+      "channels": 2
+    }
+  }
+}

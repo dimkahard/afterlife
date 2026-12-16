@@ -1,0 +1,6 @@
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+PASS five saved echoes, replay attack deals damage: 46.0 -> -10.0
+PASS twelve room transitions, four boss phase transitions, ending trigger (forced damage)
+USER WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+   at: cleanup (core/object/object.cpp:2284)

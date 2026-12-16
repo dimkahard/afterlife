@@ -1,0 +1,16 @@
+extends RefCounted
+## Permanent, deliberately small first version. Costs use existing meta shards.
+const ORDER := ["iron_root","iron_will","blood_pact","ashen_nova", "soul_root","soul_flow","abyssal_wave", "echo_root","echo_bond","soul_drain"]
+const NODES := {
+ "iron_root": {"branch":0,"tier":0,"cost":35,"requires":"","kind":"passive","mods":{"hp":12},"en":"Ashen Vigor","ru":"Пепельная плоть","desc_en":"+12 maximum health.","desc_ru":"+12 к максимуму здоровья.","icon":"heart"},
+ "iron_will": {"branch":0,"tier":1,"cost":65,"requires":"iron_root","kind":"passive","mods":{"defense":1},"en":"Iron Resolve","ru":"Железная воля","desc_en":"+1 defense against every hit.","desc_ru":"+1 к защите от каждого удара.","icon":"shield"},
+ "blood_pact": {"branch":0,"tier":2,"cost":105,"requires":"iron_will","kind":"active","ability":"blood_pact","en":"Blood Pact","ru":"Кровавый обет","desc_en":"Active: spend 12% max health for temporary double attack damage. Cooldown 14 s.","desc_ru":"Активное: потратьте 12% максимума здоровья ради временного двойного урона атак. Перезарядка 14 с.","icon":"blood"},
+ "ashen_nova": {"branch":0,"tier":3,"cost":160,"requires":"blood_pact","kind":"active","ability":"ashen_nova","en":"Ashen Nova","ru":"Пепельная вспышка","desc_en":"New active: instant burst within 110 units, 125% of base attack damage. 30 stamina (mana with staff), 9 s cooldown.","desc_ru":"Новое активное умение: удар в радиусе 110, урон 125% базовой атаки. 30 выносливости (с посохом — маны), перезарядка 9 с.","icon":"nova"},
+ "soul_root": {"branch":1,"tier":0,"cost":35,"requires":"","kind":"passive","mods":{"stamina":10},"en":"Deep Breath","ru":"Глубокий вдох","desc_en":"+10 maximum stamina.","desc_ru":"+10 к максимуму выносливости.","icon":"wind"},
+ "soul_flow": {"branch":1,"tier":1,"cost":65,"requires":"soul_root","kind":"passive","mods":{"ability_cost":-0.08},"en":"Soul Economy","ru":"Течение души","desc_en":"Abilities cost 8% less stamina or mana; health costs are unchanged.","desc_ru":"Умения тратят на 8% меньше выносливости или маны; цена в здоровье не меняется.","icon":"soul"},
+ "abyssal_wave": {"branch":1,"tier":2,"cost":105,"requires":"soul_flow","kind":"active","ability":"abyssal_wave","en":"Abyssal Wave","ru":"Волна бездны","desc_en":"Active: wave of energy, 35 stamina (mana with staff), 8 s cooldown.","desc_ru":"Активное: волна энергии, 35 выносливости (с посохом — маны), перезарядка 8 с.","icon":"wave"},
+ "echo_root": {"branch":2,"tier":0,"cost":35,"requires":"","kind":"passive","mods":{"echo_hp":12},"en":"Lasting Echo","ru":"Крепкое эхо","desc_en":"Echoes gain 12 maximum health.","desc_ru":"Эхо получают 12 к максимуму здоровья.","icon":"echo"},
+ "echo_bond": {"branch":2,"tier":1,"cost":65,"requires":"echo_root","kind":"passive","mods":{"echo_dmg":0.08},"en":"Resonance","ru":"Созвучие","desc_en":"Echo damage +8%.","desc_ru":"Урон эхо +8%.","icon":"bond"},
+ "soul_drain": {"branch":2,"tier":2,"cost":105,"requires":"echo_bond","kind":"active","ability":"soul_drain","en":"Soul Drain","ru":"Поглощение души","desc_en":"Active: drain an enemy, 20 stamina (mana with staff), 10 s cooldown.","desc_ru":"Активное: поглощение жизни врага, 20 выносливости (с посохом — маны), перезарядка 10 с.","icon":"drain"},
+}
+const BASE_ABILITIES := ["soul_strike","phantom_blade"]

@@ -1,0 +1,207 @@
+{
+	"echoes": {
+		"fixed_room_00": [
+			{
+				"e": [
+					[
+						0.1,
+						"attack",
+						{
+							"aim": 0,
+							"combo": 0
+						}
+					]
+				],
+				"geometry": "arena_1280x720_v1",
+				"room": "fixed_room_00",
+				"s": [
+					[
+						0,
+						700,
+						230,
+						0,
+						"idle"
+					],
+					[
+						1,
+						700,
+						230,
+						0,
+						"idle"
+					]
+				],
+				"t": 1,
+				"v": 1
+			},
+			{
+				"e": [
+					[
+						0.1,
+						"attack",
+						{
+							"aim": 0,
+							"combo": 0
+						}
+					]
+				],
+				"geometry": "arena_1280x720_v1",
+				"room": "fixed_room_00",
+				"s": [
+					[
+						0,
+						700,
+						230,
+						0,
+						"idle"
+					],
+					[
+						1,
+						700,
+						230,
+						0,
+						"idle"
+					]
+				],
+				"t": 1,
+				"v": 1
+			},
+			{
+				"e": [
+					[
+						0.1,
+						"attack",
+						{
+							"aim": 0,
+							"combo": 0
+						}
+					]
+				],
+				"geometry": "arena_1280x720_v1",
+				"room": "fixed_room_00",
+				"s": [
+					[
+						0,
+						700,
+						230,
+						0,
+						"idle"
+					],
+					[
+						1,
+						700,
+						230,
+						0,
+						"idle"
+					]
+				],
+				"t": 1,
+				"v": 1
+			},
+			{
+				"e": [
+					[
+						0.1,
+						"attack",
+						{
+							"aim": 0,
+							"combo": 0
+						}
+					]
+				],
+				"geometry": "arena_1280x720_v1",
+				"room": "fixed_room_00",
+				"s": [
+					[
+						0,
+						700,
+						230,
+						0,
+						"idle"
+					],
+					[
+						1,
+						700,
+						230,
+						0,
+						"idle"
+					]
+				],
+				"t": 1,
+				"v": 1
+			},
+			{
+				"e": [
+					[
+						0.1,
+						"attack",
+						{
+							"aim": 0,
+							"combo": 0
+						}
+					]
+				],
+				"geometry": "arena_1280x720_v1",
+				"room": "fixed_room_00",
+				"s": [
+					[
+						0,
+						700,
+						230,
+						0,
+						"idle"
+					],
+					[
+						1,
+						700,
+						230,
+						0,
+						"idle"
+					]
+				],
+				"t": 1,
+				"v": 1
+			}
+		]
+	},
+	"meta": {
+		"abilities_unlocked": [
+			"shadow_dash"
+		],
+		"achievements": {
+
+		},
+		"artifacts_found": [],
+		"endings": [],
+		"first_run_done": false,
+		"secret_boss_unlocked": false,
+		"shards": 1119,
+		"stats": {
+			"bosses_killed": 0,
+			"damage_dealt": 0,
+			"damage_taken": 0,
+			"deaths": 0,
+			"echo_hits": 4,
+			"kills": 33,
+			"max_echoes": 0,
+			"perfect_dodges": 0,
+			"play_time": 0,
+			"runs": 1,
+			"wins": 0
+		},
+		"story_flags": {
+
+		},
+		"total_shards_earned": 1119,
+		"upgrades": {
+
+		},
+		"weapons_unlocked": [
+			"broken_blade"
+		]
+	},
+	"run": null,
+	"settings_hint": {
+
+	},
+	"version": 1
+}
